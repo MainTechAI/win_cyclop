@@ -98,21 +98,19 @@ Based on [Cyclop for macOS](https://github.com/akalikbergenov/cyclop) by **akali
 <!-- virustotal:start -->
 ## VirusTotal scans
 
-Scan target: `windows-v0.4.1`. Results refer to these exact file hashes.
+Scan target: `windows-v0.4.2`. Results refer to these exact file hashes.
 
 | File / report | Status | Malicious | Suspicious | Undetected | Harmless | Other* | Analysis time |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [CyclopWindows.exe](https://www.virustotal.com/gui/file/26004edb987709f253790a79c8779f081609ea5b73052b26ffbb33328008bc68) | Not completed | — | — | — | — | — | — |
-| [CyclopWindows-win-x64.zip](https://www.virustotal.com/gui/file/a3513ad074c973839241abb84accd43454cd293bfbbf75c38b54048789721ab8) | Not completed | — | — | — | — | — | — |
+| [CyclopWindows.exe](https://www.virustotal.com/gui/file/4794d9bcb0850fd5b94f6cc1bcf9f1785745106009acc2ed328687c519cf9728) | Completed | 3 | 0 | 63 | 0 | 6 | 2026-11-28 22:14 UTC |
+| [CyclopWindows-win-x64.zip](https://www.virustotal.com/gui/file/c5885e0b581ebe3be76e204b0575c63458aa87db1b5bfd23ce2ecf4f2b5f5956) | Completed | 0 | 0 | 65 | 0 | 7 | 2026-11-28 22:16 UTC |
 
 *Other includes timeouts, failures and unsupported file types. Undetected means no detection; it is not a safety guarantee.
 
 SHA-256:
 
-- `CyclopWindows.exe`: `26004edb987709f253790a79c8779f081609ea5b73052b26ffbb33328008bc68`
-  - VirusTotal analysis not found
-- `CyclopWindows-win-x64.zip`: `a3513ad074c973839241abb84accd43454cd293bfbbf75c38b54048789721ab8`
-  - VirusTotal analysis not found
+- `CyclopWindows.exe`: `4794d9bcb0850fd5b94f6cc1bcf9f1785745106009acc2ed328687c519cf9728`
+- `CyclopWindows-win-x64.zip`: `c5885e0b581ebe3be76e204b0575c63458aa87db1b5bfd23ce2ecf4f2b5f5956`
 
 Reports may change as engines update. Known hashes reuse their existing report; the table shows that report’s analysis time.
 <!-- virustotal:end -->
